@@ -38,7 +38,7 @@ setopt hist_find_no_dups
 # Aliases
 alias ls="eza"
 alias ll="eza -la -h --icons=auto --group-directories-first --no-user"
-alias cat="bat --color=always"
+alias bat="bat --color=always"
 ### Find & view content with fzf & bat
 alias llc="fzf | xargs bat --color=always"
 ## Python
